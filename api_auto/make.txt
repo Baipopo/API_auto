@@ -1,0 +1,55 @@
+使用说明
+1. 安装依赖
+bash
+pip install -r requirements.txt
+2. 配置修改
+编辑 config/config.py，修改以下配置：
+
+BASE_URL: 你的API基础地址
+
+TOKEN_URL: 获取token的接口路径
+
+TOKEN_USERNAME/TOKEN_PASSWORD: 登录凭证
+
+3. 编写测试数据
+在 data/test_data.yaml 中添加你的测试用例，每个用例包含：
+
+yaml
+- name: "用例名称"
+  description: "用例描述"
+  method: "GET/POST/PUT/DELETE"
+  url: "/api/endpoint"
+  params: {}        # URL参数
+  json_data: {}     # JSON请求体
+  data: {}          # 表单数据
+  token: null       # null=使用全局token, false=不使用, str=指定token
+  headers: {}       # 自定义请求头
+  expected:
+    status_code: 200
+    response_fields: ["field1", "field2"]  # 需要验证的字段
+    field_values: {"field": "value"}       # 需要验证的字段值
+    max_response_time: 3                    # 最大响应时间(秒)
+4. 运行测试
+bash
+# 运行所有测试，生成HTML报告
+python run.py
+
+# 生成Allure报告
+python run.py --report allure
+
+# 生成两种报告
+python run.py --report both
+
+# 并行执行(4个进程)
+python run.py --parallel 4
+
+# 指定测试环境
+python run.py --env staging
+
+# 直接使用pytest运行
+pytest testcases/test_api.py -v -s --html=reports/report.html
+5. 查看报告
+HTML报告：reports/report_20240101_120000.html
+
+Allure报告：运行后执行 allure serve reports/allure-results
+

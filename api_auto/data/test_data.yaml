@@ -1,0 +1,123 @@
+# 测试配置
+config:
+  base_url: "https://httpbin.org"
+  timeout: 30
+
+# 测试用例
+test_cases:
+  # GET请求测试
+  - name: "测试GET请求-无参数"
+    description: "验证基本GET请求"
+    method: "GET"
+    url: "/get"
+    token: false  # false表示不使用token
+    expected:
+      status_code: 200
+      response_fields:
+        - "url"
+        - "headers"
+        - "origin"
+
+  - name: "测试GET请求-带参数"
+    description: "验证带参数的GET请求"
+    method: "GET"
+    url: "/get"
+    params:
+      name: "test"
+      age: 25
+    token: false
+    expected:
+      status_code: 200
+      response_fields:
+        - "args"
+        - "args.name"
+        - "args.age"
+
+  # POST请求测试
+  - name: "测试POST请求-JSON数据"
+    description: "验证POST请求发送JSON数据"
+    method: "POST"
+    url: "/post"
+    json_data:
+      username: "admin"
+      password: "123456"
+    token: false
+    expected:
+      status_code: 200
+      response_fields:
+        - "json"
+        - "json.username"
+        - "json.password"
+
+  - name: "测试POST请求-表单数据"
+    description: "验证POST请求发送表单数据"
+    method: "POST"
+    url: "/post"
+    data:
+      name: "test_user"
+      email: "test@example.com"
+    token: false
+    expected:
+      status_code: 200
+      response_fields:
+        - "form"
+        - "form.name"
+        - "form.email"
+
+  # 需要Token的测试（示例）
+  - name: "测试需要认证的接口"
+    description: "验证带Token的请求"
+    method: "POST"
+    url: "/post"
+    json_data:
+      action: "get_user_info"
+      user_id: 1
+    token: null  # null表示使用全局token
+    expected:
+      status_code: 200
+      response_fields:
+        - "json"
+        - "json.action"
+
+  # 状态码验证测试
+  - name: "测试404状态码"
+    description: "验证不存在的路径返回404"
+    method: "GET"
+    url: "/status/404"
+    token: false
+    expected:
+      status_code: 404
+
+  - name: "测试500状态码"
+    description: "验证服务器错误返回500"
+    method: "GET"
+    url: "/status/500"
+    token: false
+    expected:
+      status_code: 500
+
+  - name: "测试DELETE请求"
+    description: "验证DELETE请求"
+    method: "DELETE"
+    url: "/delete"
+    token: false
+    expected:
+      status_code: 200
+      response_fields:
+        - "url"
+        - "data"
+
+  - name: "测试PUT请求"
+    description: "验证PUT请求"
+    method: "PUT"
+    url: "/put"
+    json_data:
+      id: 1
+      title: "updated_title"
+    token: false
+    expected:
+      status_code: 200
+      response_fields:
+        - "json"
+        - "json.id"
+        - "json.title"

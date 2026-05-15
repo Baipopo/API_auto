@@ -1,0 +1,45 @@
+# config/environments.yaml
+environments:
+  test:
+    base_url: "http://test-api.example.com"
+    db:
+      host: "test-db.example.com"
+      port: 3306
+      user: "test_user"
+      password: "test_pass"
+    redis:
+      host: "test-redis.example.com"
+      port: 6379
+    
+  staging:
+    base_url: "http://staging-api.example.com"
+    db:
+      host: "staging-db.example.com"
+      port: 3306
+      user: "staging_user"
+      password: "staging_pass"
+    
+  prod:
+    base_url: "https://api.example.com"
+    db:
+      host: "prod-db.example.com"
+      port: 3306
+      user: "prod_user"
+      password: "prod_pass"
+
+# 环境管理器
+class EnvironmentManager:
+    def __init__(self, env="test"):
+        with open("config/environments.yaml") as f:
+            config = yaml.safe_load(f)
+        self.env_config = config["environments"].get(env, {})
+    
+    def get(self, key, default=None):
+        """获取配置，支持点号分隔"""
+        keys = key.split(".")
+        value = self.env_config
+        for k in keys:
+            value = value.get(k)
+            if value is None:
+                return default
+        return value

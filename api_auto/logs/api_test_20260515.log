@@ -1,0 +1,676 @@
+2026-05-15 23:02:43,820 - api_test - INFO - 成功加载YAML文件: c:\Users\Administrator\Desktop\api_auto\data\test_data.yaml
+2026-05-15 23:02:43,825 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:43,825 - api_test - INFO - 执行用例: 测试GET请求-无参数
+2026-05-15 23:02:43,825 - api_test - INFO - 用例描述: 验证基本GET请求
+2026-05-15 23:02:43,825 - api_test - INFO - ==================================================
+2026-05-15 23:02:43,825 - api_test - INFO - 请求方法: GET
+2026-05-15 23:02:43,825 - api_test - INFO - 请求URL: https://httpbin.org/get
+2026-05-15 23:02:43,826 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:46,520 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:46,520 - api_test - INFO - 响应内容: {
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a073596-29c6bca70d6c5feb6fc8f4ae"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/get"
+}
+2026-05-15 23:02:46,520 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:46,520 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:46,520 - api_test - INFO - ✓ 字段存在断言成功: url = https://httpbin.org/get
+2026-05-15 23:02:46,520 - api_test - INFO - ✓ 字段存在断言成功: headers = {'Accept': '*/*', 'Accept-Encoding': 'gzip, deflate, zstd', 'Content-Type': 'application/json', 'Host': 'httpbin.org', 'User-Agent': 'ApiTestFramework/1.0', 'X-Amzn-Trace-Id': 'Root=1-6a073596-29c6bca70d6c5feb6fc8f4ae'}
+2026-05-15 23:02:46,520 - api_test - INFO - ✓ 字段存在断言成功: origin = 183.9.200.232
+2026-05-15 23:02:46,520 - api_test - INFO - ✓ 所有期望字段存在: ['url', 'headers', 'origin']
+2026-05-15 23:02:46,520 - api_test - INFO - 用例执行完成: 测试GET请求-无参数 ✓
+
+2026-05-15 23:02:46,523 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:46,523 - api_test - INFO - 执行用例: 测试GET请求-带参数
+2026-05-15 23:02:46,523 - api_test - INFO - 用例描述: 验证带参数的GET请求
+2026-05-15 23:02:46,523 - api_test - INFO - ==================================================
+2026-05-15 23:02:46,523 - api_test - INFO - 请求方法: GET
+2026-05-15 23:02:46,523 - api_test - INFO - 请求URL: https://httpbin.org/get
+2026-05-15 23:02:46,524 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:46,524 - api_test - INFO - 请求参数(params): {
+  "name": "test",
+  "age": 25
+}
+2026-05-15 23:02:48,385 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:48,386 - api_test - INFO - 响应内容: {
+  "args": {
+    "age": "25",
+    "name": "test"
+  },
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a073596-4307e2f046bfc9e34059e0f2"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/get?name=test&age=25"
+}
+2026-05-15 23:02:48,386 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:48,386 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:48,386 - api_test - INFO - ✓ 字段存在断言成功: args = {'age': '25', 'name': 'test'}
+2026-05-15 23:02:48,386 - api_test - INFO - ✓ 字段存在断言成功: args.name = test
+2026-05-15 23:02:48,386 - api_test - INFO - ✓ 字段存在断言成功: args.age = 25
+2026-05-15 23:02:48,387 - api_test - INFO - ✓ 所有期望字段存在: ['args', 'args.name', 'args.age']
+2026-05-15 23:02:48,387 - api_test - INFO - 用例执行完成: 测试GET请求-带参数 ✓
+
+2026-05-15 23:02:48,390 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:48,390 - api_test - INFO - 执行用例: 测试POST请求-JSON数据
+2026-05-15 23:02:48,390 - api_test - INFO - 用例描述: 验证POST请求发送JSON数据
+2026-05-15 23:02:48,390 - api_test - INFO - ==================================================
+2026-05-15 23:02:48,390 - api_test - INFO - 请求方法: POST
+2026-05-15 23:02:48,390 - api_test - INFO - 请求URL: https://httpbin.org/post
+2026-05-15 23:02:48,391 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:48,391 - api_test - INFO - 请求数据(json): {
+  "username": "admin",
+  "password": "123456"
+}
+2026-05-15 23:02:49,399 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:49,399 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "{\"username\": \"admin\", \"password\": \"123456\"}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "43",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a073598-2f1a07902fc9ed6026297e20"
+  },
+  "json": {
+    "password": "123456",
+    "username": "admin"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/post"
+}
+2026-05-15 23:02:49,400 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:49,400 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:49,400 - api_test - INFO - ✓ 字段存在断言成功: json = {'password': '123456', 'username': 'admin'}
+2026-05-15 23:02:49,400 - api_test - INFO - ✓ 字段存在断言成功: json.username = admin
+2026-05-15 23:02:49,400 - api_test - INFO - ✓ 字段存在断言成功: json.password = 123456
+2026-05-15 23:02:49,400 - api_test - INFO - ✓ 所有期望字段存在: ['json', 'json.username', 'json.password']
+2026-05-15 23:02:49,400 - api_test - INFO - 用例执行完成: 测试POST请求-JSON数据 ✓
+
+2026-05-15 23:02:49,402 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:49,403 - api_test - INFO - 执行用例: 测试POST请求-表单数据
+2026-05-15 23:02:49,403 - api_test - INFO - 用例描述: 验证POST请求发送表单数据
+2026-05-15 23:02:49,403 - api_test - INFO - ==================================================
+2026-05-15 23:02:49,403 - api_test - INFO - 请求方法: POST
+2026-05-15 23:02:49,403 - api_test - INFO - 请求URL: https://httpbin.org/post
+2026-05-15 23:02:49,403 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:49,403 - api_test - INFO - 请求数据(data): {
+  "name": "test_user",
+  "email": "test@example.com"
+}
+2026-05-15 23:02:49,713 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:49,713 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "name=test_user&email=test%40example.com",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "39",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a073599-67a0623f06c3d2ae692f661b"
+  },
+  "json": null,
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/post"
+}
+2026-05-15 23:02:49,713 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:49,713 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:49,714 - api_test - INFO - ✓ 字段存在断言成功: form = {}
+2026-05-15 23:02:49,714 - api_test - ERROR - 字段不存在或获取失败: form.name, 错误: 'name'
+2026-05-15 23:02:49,714 - api_test - ERROR - 字段不存在或获取失败: form.email, 错误: 'email'
+2026-05-15 23:02:49,714 - api_test - ERROR - 以下字段不存在: form.name, form.email
+2026-05-15 23:02:49,811 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:49,812 - api_test - INFO - 执行用例: 测试需要认证的接口
+2026-05-15 23:02:49,812 - api_test - INFO - 用例描述: 验证带Token的请求
+2026-05-15 23:02:49,812 - api_test - INFO - ==================================================
+2026-05-15 23:02:49,812 - api_test - INFO - 请求方法: POST
+2026-05-15 23:02:49,812 - api_test - INFO - 请求URL: https://httpbin.org/post
+2026-05-15 23:02:49,812 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:49,812 - api_test - INFO - 请求数据(json): {
+  "action": "get_user_info",
+  "user_id": 1
+}
+2026-05-15 23:02:50,059 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:50,060 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "{\"action\": \"get_user_info\", \"user_id\": 1}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "41",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a073599-7f6f9b742365089e153f9cca"
+  },
+  "json": {
+    "action": "get_user_info",
+    "user_id": 1
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/post"
+}
+2026-05-15 23:02:50,060 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:50,060 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:50,060 - api_test - INFO - ✓ 字段存在断言成功: json = {'action': 'get_user_info', 'user_id': 1}
+2026-05-15 23:02:50,060 - api_test - INFO - ✓ 字段存在断言成功: json.action = get_user_info
+2026-05-15 23:02:50,060 - api_test - INFO - ✓ 所有期望字段存在: ['json', 'json.action']
+2026-05-15 23:02:50,060 - api_test - INFO - 用例执行完成: 测试需要认证的接口 ✓
+
+2026-05-15 23:02:50,062 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:50,062 - api_test - INFO - 执行用例: 测试404状态码
+2026-05-15 23:02:50,062 - api_test - INFO - 用例描述: 验证不存在的路径返回404
+2026-05-15 23:02:50,062 - api_test - INFO - ==================================================
+2026-05-15 23:02:50,062 - api_test - INFO - 请求方法: GET
+2026-05-15 23:02:50,062 - api_test - INFO - 请求URL: https://httpbin.org/status/404
+2026-05-15 23:02:50,062 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:50,999 - api_test - INFO - 响应状态码: 404
+2026-05-15 23:02:50,999 - api_test - INFO - 响应内容: 
+2026-05-15 23:02:50,999 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:50,999 - api_test - INFO - ✓ 状态码断言成功: 404
+2026-05-15 23:02:50,999 - api_test - INFO - 用例执行完成: 测试404状态码 ✓
+
+2026-05-15 23:02:51,001 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:51,001 - api_test - INFO - 执行用例: 测试500状态码
+2026-05-15 23:02:51,001 - api_test - INFO - 用例描述: 验证服务器错误返回500
+2026-05-15 23:02:51,001 - api_test - INFO - ==================================================
+2026-05-15 23:02:51,002 - api_test - INFO - 请求方法: GET
+2026-05-15 23:02:51,002 - api_test - INFO - 请求URL: https://httpbin.org/status/500
+2026-05-15 23:02:51,002 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:51,368 - api_test - INFO - 响应状态码: 500
+2026-05-15 23:02:51,368 - api_test - INFO - 响应内容: 
+2026-05-15 23:02:51,368 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:51,368 - api_test - INFO - ✓ 状态码断言成功: 500
+2026-05-15 23:02:51,368 - api_test - INFO - 用例执行完成: 测试500状态码 ✓
+
+2026-05-15 23:02:51,370 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:51,370 - api_test - INFO - 执行用例: 测试DELETE请求
+2026-05-15 23:02:51,370 - api_test - INFO - 用例描述: 验证DELETE请求
+2026-05-15 23:02:51,370 - api_test - INFO - ==================================================
+2026-05-15 23:02:51,370 - api_test - INFO - 请求方法: DELETE
+2026-05-15 23:02:51,371 - api_test - INFO - 请求URL: https://httpbin.org/delete
+2026-05-15 23:02:51,371 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:51,641 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:51,641 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "0",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a07359b-479127f5765b18dc5a4c279b"
+  },
+  "json": null,
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/delete"
+}
+2026-05-15 23:02:51,641 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:51,641 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:51,641 - api_test - INFO - ✓ 字段存在断言成功: url = https://httpbin.org/delete
+2026-05-15 23:02:51,641 - api_test - INFO - ✓ 字段存在断言成功: data = 
+2026-05-15 23:02:51,641 - api_test - INFO - ✓ 所有期望字段存在: ['url', 'data']
+2026-05-15 23:02:51,641 - api_test - INFO - 用例执行完成: 测试DELETE请求 ✓
+
+2026-05-15 23:02:51,643 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:51,643 - api_test - INFO - 执行用例: 测试PUT请求
+2026-05-15 23:02:51,643 - api_test - INFO - 用例描述: 验证PUT请求
+2026-05-15 23:02:51,643 - api_test - INFO - ==================================================
+2026-05-15 23:02:51,643 - api_test - INFO - 请求方法: PUT
+2026-05-15 23:02:51,644 - api_test - INFO - 请求URL: https://httpbin.org/put
+2026-05-15 23:02:51,644 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:02:51,644 - api_test - INFO - 请求数据(json): {
+  "id": 1,
+  "title": "updated_title"
+}
+2026-05-15 23:02:52,021 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:02:52,021 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "{\"id\": 1, \"title\": \"updated_title\"}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "35",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a07359b-4471c9ed011a64ab037d5c48"
+  },
+  "json": {
+    "id": 1,
+    "title": "updated_title"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/put"
+}
+2026-05-15 23:02:52,021 - api_test - INFO - ==================================================
+
+2026-05-15 23:02:52,021 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:02:52,021 - api_test - INFO - ✓ 字段存在断言成功: json = {'id': 1, 'title': 'updated_title'}
+2026-05-15 23:02:52,021 - api_test - INFO - ✓ 字段存在断言成功: json.id = 1
+2026-05-15 23:02:52,021 - api_test - INFO - ✓ 字段存在断言成功: json.title = updated_title
+2026-05-15 23:02:52,021 - api_test - INFO - ✓ 所有期望字段存在: ['json', 'json.id', 'json.title']
+2026-05-15 23:02:52,021 - api_test - INFO - 用例执行完成: 测试PUT请求 ✓
+
+2026-05-15 23:02:52,030 - api_test - INFO - 成功加载YAML文件: c:\Users\Administrator\Desktop\api_auto\data\test_data.yaml
+2026-05-15 23:02:52,030 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:52,030 - api_test - INFO - 执行用例: 测试GET请求-带参数
+2026-05-15 23:02:52,030 - api_test - INFO - 用例描述: 验证带参数的GET请求
+2026-05-15 23:02:52,044 - api_test - INFO - 成功加载YAML文件: c:\Users\Administrator\Desktop\api_auto\data\test_data.yaml
+2026-05-15 23:02:52,044 - api_test - INFO - 
+============================================================
+2026-05-15 23:02:52,044 - api_test - INFO - 执行用例: 测试POST请求-JSON数据
+2026-05-15 23:02:52,044 - api_test - INFO - 用例描述: 验证POST请求发送JSON数据
+2026-05-15 23:17:05,191 - api_test - INFO - 成功加载YAML文件: c:\Users\Administrator\Desktop\api_auto\data\test_data.yaml
+2026-05-15 23:17:05,195 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:05,195 - api_test - INFO - 执行用例: 测试GET请求-无参数
+2026-05-15 23:17:05,195 - api_test - INFO - 用例描述: 验证基本GET请求
+2026-05-15 23:17:05,195 - api_test - INFO - ==================================================
+2026-05-15 23:17:05,195 - api_test - INFO - 请求方法: GET
+2026-05-15 23:17:05,195 - api_test - INFO - 请求URL: https://httpbin.org/get
+2026-05-15 23:17:05,195 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:08,232 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:08,232 - api_test - INFO - 响应内容: {
+  "args": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738f4-371f4cb31223d8e071eef60a"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/get"
+}
+2026-05-15 23:17:08,232 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:08,233 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:08,233 - api_test - INFO - ✓ 字段存在断言成功: url = https://httpbin.org/get
+2026-05-15 23:17:08,233 - api_test - INFO - ✓ 字段存在断言成功: headers = {'Accept': '*/*', 'Accept-Encoding': 'gzip, deflate, zstd', 'Content-Type': 'application/json', 'Host': 'httpbin.org', 'User-Agent': 'ApiTestFramework/1.0', 'X-Amzn-Trace-Id': 'Root=1-6a0738f4-371f4cb31223d8e071eef60a'}
+2026-05-15 23:17:08,233 - api_test - INFO - ✓ 字段存在断言成功: origin = 183.9.200.232
+2026-05-15 23:17:08,233 - api_test - INFO - ✓ 所有期望字段存在: ['url', 'headers', 'origin']
+2026-05-15 23:17:08,233 - api_test - INFO - 用例执行完成: 测试GET请求-无参数 ✓
+
+2026-05-15 23:17:08,235 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:08,236 - api_test - INFO - 执行用例: 测试GET请求-带参数
+2026-05-15 23:17:08,236 - api_test - INFO - 用例描述: 验证带参数的GET请求
+2026-05-15 23:17:08,236 - api_test - INFO - ==================================================
+2026-05-15 23:17:08,236 - api_test - INFO - 请求方法: GET
+2026-05-15 23:17:08,236 - api_test - INFO - 请求URL: https://httpbin.org/get
+2026-05-15 23:17:08,236 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:08,236 - api_test - INFO - 请求参数(params): {
+  "name": "test",
+  "age": 25
+}
+2026-05-15 23:17:09,934 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:09,934 - api_test - INFO - 响应内容: {
+  "args": {
+    "age": "25",
+    "name": "test"
+  },
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738f4-29e3f5d2379f5eb973142482"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/get?name=test&age=25"
+}
+2026-05-15 23:17:09,935 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:09,935 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:09,935 - api_test - INFO - ✓ 字段存在断言成功: args = {'age': '25', 'name': 'test'}
+2026-05-15 23:17:09,935 - api_test - INFO - ✓ 字段存在断言成功: args.name = test
+2026-05-15 23:17:09,935 - api_test - INFO - ✓ 字段存在断言成功: args.age = 25
+2026-05-15 23:17:09,935 - api_test - INFO - ✓ 所有期望字段存在: ['args', 'args.name', 'args.age']
+2026-05-15 23:17:09,935 - api_test - INFO - 用例执行完成: 测试GET请求-带参数 ✓
+
+2026-05-15 23:17:09,937 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:09,937 - api_test - INFO - 执行用例: 测试POST请求-JSON数据
+2026-05-15 23:17:09,937 - api_test - INFO - 用例描述: 验证POST请求发送JSON数据
+2026-05-15 23:17:09,937 - api_test - INFO - ==================================================
+2026-05-15 23:17:09,937 - api_test - INFO - 请求方法: POST
+2026-05-15 23:17:09,937 - api_test - INFO - 请求URL: https://httpbin.org/post
+2026-05-15 23:17:09,937 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:09,938 - api_test - INFO - 请求数据(json): {
+  "username": "admin",
+  "password": "123456"
+}
+2026-05-15 23:17:10,493 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:10,493 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "{\"username\": \"admin\", \"password\": \"123456\"}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "43",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738f6-508735615e85a1a3555498c8"
+  },
+  "json": {
+    "password": "123456",
+    "username": "admin"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/post"
+}
+2026-05-15 23:17:10,493 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:10,493 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:10,493 - api_test - INFO - ✓ 字段存在断言成功: json = {'password': '123456', 'username': 'admin'}
+2026-05-15 23:17:10,493 - api_test - INFO - ✓ 字段存在断言成功: json.username = admin
+2026-05-15 23:17:10,494 - api_test - INFO - ✓ 字段存在断言成功: json.password = 123456
+2026-05-15 23:17:10,494 - api_test - INFO - ✓ 所有期望字段存在: ['json', 'json.username', 'json.password']
+2026-05-15 23:17:10,494 - api_test - INFO - 用例执行完成: 测试POST请求-JSON数据 ✓
+
+2026-05-15 23:17:10,496 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:10,496 - api_test - INFO - 执行用例: 测试POST请求-表单数据
+2026-05-15 23:17:10,496 - api_test - INFO - 用例描述: 验证POST请求发送表单数据
+2026-05-15 23:17:10,496 - api_test - INFO - ==================================================
+2026-05-15 23:17:10,496 - api_test - INFO - 请求方法: POST
+2026-05-15 23:17:10,496 - api_test - INFO - 请求URL: https://httpbin.org/post
+2026-05-15 23:17:10,496 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:10,496 - api_test - INFO - 请求数据(data): {
+  "name": "test_user",
+  "email": "test@example.com"
+}
+2026-05-15 23:17:10,842 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:10,843 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "name=test_user&email=test%40example.com",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "39",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738f6-6cef08da09a6557f3a566348"
+  },
+  "json": null,
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/post"
+}
+2026-05-15 23:17:10,843 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:10,843 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:10,844 - api_test - INFO - ✓ 字段存在断言成功: form = {}
+2026-05-15 23:17:10,844 - api_test - ERROR - 字段不存在或获取失败: form.name, 错误: 'name'
+2026-05-15 23:17:10,845 - api_test - ERROR - 字段不存在或获取失败: form.email, 错误: 'email'
+2026-05-15 23:17:10,845 - api_test - ERROR - 以下字段不存在: form.name, form.email
+2026-05-15 23:17:10,940 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:10,941 - api_test - INFO - 执行用例: 测试需要认证的接口
+2026-05-15 23:17:10,941 - api_test - INFO - 用例描述: 验证带Token的请求
+2026-05-15 23:17:10,941 - api_test - INFO - ==================================================
+2026-05-15 23:17:10,941 - api_test - INFO - 请求方法: POST
+2026-05-15 23:17:10,941 - api_test - INFO - 请求URL: https://httpbin.org/post
+2026-05-15 23:17:10,941 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:10,941 - api_test - INFO - 请求数据(json): {
+  "action": "get_user_info",
+  "user_id": 1
+}
+2026-05-15 23:17:12,135 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:12,136 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "{\"action\": \"get_user_info\", \"user_id\": 1}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "41",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738f7-7510a8383a25847853efe55d"
+  },
+  "json": {
+    "action": "get_user_info",
+    "user_id": 1
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/post"
+}
+2026-05-15 23:17:12,136 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:12,136 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:12,136 - api_test - INFO - ✓ 字段存在断言成功: json = {'action': 'get_user_info', 'user_id': 1}
+2026-05-15 23:17:12,136 - api_test - INFO - ✓ 字段存在断言成功: json.action = get_user_info
+2026-05-15 23:17:12,136 - api_test - INFO - ✓ 所有期望字段存在: ['json', 'json.action']
+2026-05-15 23:17:12,136 - api_test - INFO - 用例执行完成: 测试需要认证的接口 ✓
+
+2026-05-15 23:17:12,138 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:12,139 - api_test - INFO - 执行用例: 测试404状态码
+2026-05-15 23:17:12,139 - api_test - INFO - 用例描述: 验证不存在的路径返回404
+2026-05-15 23:17:12,139 - api_test - INFO - ==================================================
+2026-05-15 23:17:12,139 - api_test - INFO - 请求方法: GET
+2026-05-15 23:17:12,139 - api_test - INFO - 请求URL: https://httpbin.org/status/404
+2026-05-15 23:17:12,139 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:12,483 - api_test - INFO - 响应状态码: 404
+2026-05-15 23:17:12,484 - api_test - INFO - 响应内容: 
+2026-05-15 23:17:12,484 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:12,485 - api_test - INFO - ✓ 状态码断言成功: 404
+2026-05-15 23:17:12,485 - api_test - INFO - 用例执行完成: 测试404状态码 ✓
+
+2026-05-15 23:17:12,491 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:12,491 - api_test - INFO - 执行用例: 测试500状态码
+2026-05-15 23:17:12,491 - api_test - INFO - 用例描述: 验证服务器错误返回500
+2026-05-15 23:17:12,491 - api_test - INFO - ==================================================
+2026-05-15 23:17:12,492 - api_test - INFO - 请求方法: GET
+2026-05-15 23:17:12,492 - api_test - INFO - 请求URL: https://httpbin.org/status/500
+2026-05-15 23:17:12,492 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:13,400 - api_test - INFO - 响应状态码: 500
+2026-05-15 23:17:13,400 - api_test - INFO - 响应内容: 
+2026-05-15 23:17:13,400 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:13,400 - api_test - INFO - ✓ 状态码断言成功: 500
+2026-05-15 23:17:13,400 - api_test - INFO - 用例执行完成: 测试500状态码 ✓
+
+2026-05-15 23:17:13,403 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:13,403 - api_test - INFO - 执行用例: 测试DELETE请求
+2026-05-15 23:17:13,403 - api_test - INFO - 用例描述: 验证DELETE请求
+2026-05-15 23:17:13,403 - api_test - INFO - ==================================================
+2026-05-15 23:17:13,403 - api_test - INFO - 请求方法: DELETE
+2026-05-15 23:17:13,403 - api_test - INFO - 请求URL: https://httpbin.org/delete
+2026-05-15 23:17:13,404 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:15,662 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:15,662 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "0",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738f9-05187d060b7400da26d75e42"
+  },
+  "json": null,
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/delete"
+}
+2026-05-15 23:17:15,663 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:15,663 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:15,663 - api_test - INFO - ✓ 字段存在断言成功: url = https://httpbin.org/delete
+2026-05-15 23:17:15,663 - api_test - INFO - ✓ 字段存在断言成功: data = 
+2026-05-15 23:17:15,663 - api_test - INFO - ✓ 所有期望字段存在: ['url', 'data']
+2026-05-15 23:17:15,663 - api_test - INFO - 用例执行完成: 测试DELETE请求 ✓
+
+2026-05-15 23:17:15,666 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:15,666 - api_test - INFO - 执行用例: 测试PUT请求
+2026-05-15 23:17:15,666 - api_test - INFO - 用例描述: 验证PUT请求
+2026-05-15 23:17:15,666 - api_test - INFO - ==================================================
+2026-05-15 23:17:15,666 - api_test - INFO - 请求方法: PUT
+2026-05-15 23:17:15,666 - api_test - INFO - 请求URL: https://httpbin.org/put
+2026-05-15 23:17:15,666 - api_test - INFO - 请求头: {
+  "Content-Type": "application/json",
+  "User-Agent": "ApiTestFramework/1.0"
+}
+2026-05-15 23:17:15,667 - api_test - INFO - 请求数据(json): {
+  "id": 1,
+  "title": "updated_title"
+}
+2026-05-15 23:17:17,603 - api_test - INFO - 响应状态码: 200
+2026-05-15 23:17:17,603 - api_test - INFO - 响应内容: {
+  "args": {},
+  "data": "{\"id\": 1, \"title\": \"updated_title\"}",
+  "files": {},
+  "form": {},
+  "headers": {
+    "Accept": "*/*",
+    "Accept-Encoding": "gzip, deflate, zstd",
+    "Content-Length": "35",
+    "Content-Type": "application/json",
+    "Host": "httpbin.org",
+    "User-Agent": "ApiTestFramework/1.0",
+    "X-Amzn-Trace-Id": "Root=1-6a0738fb-48b0aa327ce6b83a4104f430"
+  },
+  "json": {
+    "id": 1,
+    "title": "updated_title"
+  },
+  "origin": "183.9.200.232",
+  "url": "https://httpbin.org/put"
+}
+2026-05-15 23:17:17,603 - api_test - INFO - ==================================================
+
+2026-05-15 23:17:17,603 - api_test - INFO - ✓ 状态码断言成功: 200
+2026-05-15 23:17:17,603 - api_test - INFO - ✓ 字段存在断言成功: json = {'id': 1, 'title': 'updated_title'}
+2026-05-15 23:17:17,603 - api_test - INFO - ✓ 字段存在断言成功: json.id = 1
+2026-05-15 23:17:17,603 - api_test - INFO - ✓ 字段存在断言成功: json.title = updated_title
+2026-05-15 23:17:17,603 - api_test - INFO - ✓ 所有期望字段存在: ['json', 'json.id', 'json.title']
+2026-05-15 23:17:17,603 - api_test - INFO - 用例执行完成: 测试PUT请求 ✓
+
+2026-05-15 23:17:17,611 - api_test - INFO - 成功加载YAML文件: c:\Users\Administrator\Desktop\api_auto\data\test_data.yaml
+2026-05-15 23:17:17,611 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:17,611 - api_test - INFO - 执行用例: 测试GET请求-带参数
+2026-05-15 23:17:17,611 - api_test - INFO - 用例描述: 验证带参数的GET请求
+2026-05-15 23:17:17,625 - api_test - INFO - 成功加载YAML文件: c:\Users\Administrator\Desktop\api_auto\data\test_data.yaml
+2026-05-15 23:17:17,625 - api_test - INFO - 
+============================================================
+2026-05-15 23:17:17,625 - api_test - INFO - 执行用例: 测试POST请求-JSON数据
+2026-05-15 23:17:17,625 - api_test - INFO - 用例描述: 验证POST请求发送JSON数据
